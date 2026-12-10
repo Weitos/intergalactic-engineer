@@ -1,0 +1,45 @@
+{
+  "$schema": "https://opencode.ai",
+  "model": "polza/openai/gpt-6-luna-pro",
+  "provider": {
+    "polza": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "(Polza AI)",
+      "options": {
+        "baseURL": "https://polza.ai/api/v1",
+        "apiKey": "{env:POLZA_API_KEY}"
+      },
+      "models": {
+        "openai/gpt-6-luna-pro": {
+          "name": "GPT-6 Luna Pro",
+          "attachment": true,
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "limit": {
+            "context": 1000000,
+            "output": 128000
+          },
+          "tool_call": true,
+          "temperature": true
+        },
+        "tencent/hunyuan-4-flash": {
+          "name": "Tencent HY4 Flash (Fast)",
+          "tool_call": true,
+          "temperature": true
+        }
+      }
+    }
+  },
+  "mcp": {
+    "huggingface": {
+      "type": "remote",
+      "url": "https://huggingface.co/mcp",
+      "headers": {
+        "Authorization": "Bearer {env:HF_TOKEN}"
+      },
+      "enabled": true
+    }
+  }
+}

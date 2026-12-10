@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="620" viewBox="0 0 1120 620" role="img" aria-labelledby="title description">
+  <title id="title">Предыдущая палитра интерфейса</title>
+  <desc id="description">Сохранённая тёмно-сине-бирюзовая и янтарная палитра до перехода на сливово-бирюзовую гамму.</desc>
+  <rect width="1120" height="620" fill="#08131a"/>
+  <text x="56" y="62" fill="#f2f3e9" font-family="monospace" font-size="26" font-weight="bold">PREVIOUS ARCADE PALETTE</text>
+  <text x="56" y="94" fill="#83aaaa" font-family="monospace" font-size="15">Original dark navy, neon cyan and amber UI colors</text>
+
+  <g font-family="monospace" font-size="17" font-weight="bold">
+    <rect x="56" y="132" width="470" height="76" fill="#08131a" stroke="#35d9d0" stroke-width="2"/>
+    <rect x="56" y="132" width="108" height="76" fill="#08131a"/>
+    <text x="186" y="164" fill="#f2f3e9">Background</text><text x="186" y="189" fill="#83aaaa">#08131A</text>
+
+    <rect x="56" y="226" width="470" height="76" fill="#070d16" stroke="#35d9d0" stroke-width="2"/>
+    <rect x="56" y="226" width="108" height="76" fill="#070d16"/>
+    <text x="186" y="258" fill="#f2f3e9">Panel / Card</text><text x="186" y="283" fill="#83aaaa">#070D16</text>
+
+    <rect x="56" y="320" width="470" height="76" fill="#39e0d0"/>
+    <rect x="56" y="320" width="108" height="76" fill="#39e0d0"/>
+    <text x="186" y="352" fill="#08131a">Neon cyan</text><text x="186" y="377" fill="#08131a">#39E0D0</text>
+
+    <rect x="56" y="414" width="470" height="76" fill="#35d9d0"/>
+    <rect x="56" y="414" width="108" height="76" fill="#35d9d0"/>
+    <text x="186" y="446" fill="#08131a">Bright teal</text><text x="186" y="471" fill="#08131a">#35D9D0</text>
+
+    <rect x="594" y="132" width="470" height="76" fill="#e99532"/>
+    <rect x="594" y="132" width="108" height="76" fill="#e99532"/>
+    <text x="724" y="164" fill="#11151a">Primary amber</text><text x="724" y="189" fill="#11151a">#E99532</text>
+
+    <rect x="594" y="226" width="470" height="76" fill="#ffc14b"/>
+    <rect x="594" y="226" width="108" height="76" fill="#ffc14b"/>
+    <text x="724" y="258" fill="#11151a">Amber highlight</text><text x="724" y="283" fill="#11151a">#FFC14B</text>
+
+    <rect x="594" y="320" width="470" height="76" fill="#134f55"/>
+    <rect x="594" y="320" width="108" height="76" fill="#134f55"/>
+    <text x="724" y="352" fill="#f2f3e9">Deep teal</text><text x="724" y="377" fill="#f2f3e9">#134F55</text>
+
+    <rect x="594" y="414" width="470" height="76" fill="#f2f3e9"/>
+    <rect x="594" y="414" width="108" height="76" fill="#f2f3e9"/>
+    <text x="724" y="446" fill="#08131a">Main text</text><text x="724" y="471" fill="#08131a">#F2F3E9</text>
+  </g>
+  <text x="56" y="566" fill="#83aaaa" font-family="monospace" font-size="13">Saved as an SVG swatch sheet before switching to the plum / cyan reference palette.</text>
+</svg>

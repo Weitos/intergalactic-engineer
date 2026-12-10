@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap');
+
+:root {
+  font-family: 'VT323', 'Courier New', monospace;
+  color: #fff;
+  background: #08131A;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --palette-amber: #FFC14B;
+  --palette-amber-dark: #E99532;
+  --palette-panel: #070D16;
+  --palette-navy: #08131A;
+  --palette-cyan: #39E0D0;
+  --palette-teal: #134F55;
+  --palette-bright-teal: #35D9D0;
+  --palette-deep-teal: #0B141C;
+  --green: var(--palette-cyan);
+  --mint: #FFC66A;
+  --panel: rgba(7, 13, 22, 0.96);
+  --line: var(--palette-cyan);
+  --mono: 'DM Mono', ui-monospace, monospace;
+  --pixel: 'Press Start 2P', 'Courier New', monospace;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { width: 100%; min-width: 320px; min-height: 100%; margin: 0; }
+body { min-height: 100vh; }
+button, input { font: inherit; }
+button { color: inherit; }
+button:focus-visible, input:focus-visible { outline: 2px solid var(--palette-cyan); outline-offset: 3px; }
+::selection { color: #08131A; background: var(--palette-cyan); }
